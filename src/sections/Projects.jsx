@@ -87,7 +87,7 @@ const projects = [
     technologies: ["HTML", "CSS", "JavaScript"],
     icon: GraduationCap,
     status: "Completed",
-    link: "",
+    link: "https://mahez-science-schools.netlify.app/",
   },
   {
     number: "07",
